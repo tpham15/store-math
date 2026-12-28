@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Shopify real cost calculator</title>
+<meta name="claude:search" content="A Shopify cost and fees calculator. Enter orders per month, average order value, billing and payment provider, and a paper receipt prints the first-year cost: plan, card fees and extra provider fee. Compares Basic, Grow and Advanced and shows the monthly sales where each upgrade pays for itself. Bright yellow page with a white till receipt.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=JetBrains+Mono:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffc42e,#2b2106);--band:light-dark(#f0a800,#3d2f08);--ink:light-dark(#15130d,#fff3cf);--red:light-dark(#a81510,#ff8d7f);--btn:light-dark(#15130d,#ffc42e);--btnt:light-dark(#fff,#15130d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+.w{max-width:1160px;margin:auto;padding:0 20px}
+h1,h2{font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:0}h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(27px,3.6vw,36px)}
+p{max-width:66ch}a{color:inherit;font-weight:600}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:linear-gradient(90deg,var(--bg) 50%,var(--band) 50%)}
+#f{padding:44px 40px 44px 20px;justify-self:end;width:100%;max-width:580px}#f>p{margin:14px 0 24px}
+label,legend{font-weight:600;display:block;padding:0;margin-bottom:6px}fieldset{border:0;padding:0;margin:20px 0 0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+input[type=number]{width:100%;height:52px;font:800 22px Figtree,sans-serif;padding:0 14px;border:2px solid var(--ink);border-radius:8px;background:#fffdf6;color:#15130d}
+.pick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pick label{margin:0;border:2px solid var(--ink);border-radius:8px;min-height:48px;padding:10px 12px;display:flex;gap:10px;align-items:center;cursor:pointer;line-height:1.25}
+.pick label:has(:checked){background:var(--btn);color:var(--btnt)}.pick input{width:18px;height:18px;margin:0;flex:none;accent-color:#d3201a}
+#r{background:var(--band);padding:44px 20px 44px 40px}#r>div{max-width:480px}
+#slot{height:16px;background:#15130d;border-radius:99px;margin:0 -8px;position:relative;z-index:1}
+#paper{background:#fffdf6;color:#15130d;margin:-6px 12px 0;padding:28px 22px 26px;font:500 clamp(12.5px,1.5vw,15px)/1.8 "JetBrains Mono",monospace}
+#paper div{display:flex;justify-content:space-between;gap:12px}#paper span:last-child{flex:none}#paper b{font-weight:800}#paper .c{justify-content:center;text-align:center}
+#paper hr{border:0;border-top:2px dashed #15130d;margin:10px 0}#paper .t{font-weight:800;font-size:1.5em}#paper .red{color:#b81a14;font-weight:800}
+@media(max-width:760px){#top{grid-template-columns:minmax(0,1fr);background:none}#f{padding:32px 20px;max-width:none}#r{padding:28px 20px 36px}#r>div{max-width:none}}
+</style>
+<main><section id="top"><form id="f"><h1>What Shopify really costs in year one</h1><p>The plan is the small number. Card fees are usually the big one. Put in your own store.</p>
+<div class="two"><div><label for="ord">Orders a month</label><input id="ord" type="number" inputmode="numeric" min="0" max="100000" value="100"></div><div><label for="aov">Average order, $</label><input id="aov" type="number" inputmode="decimal" min="0" max="10000" value="40"></div></div>
+<fieldset><legend>Pay for the plan</legend><div class="pick"><label for="bm"><input type="radio" name="bill" id="bm" checked>Monthly</label><label for="by"><input type="radio" name="bill" id="by">Yearly</label></div></fieldset>
+<fieldset><legend>Take cards with</legend><div class="pick"><label for="ps"><input type="radio" name="pay" id="ps" checked>Shopify Payments</label><label for="po"><input type="radio" name="pay" id="po">Another provider</label></div></fieldset>
+</form><div id="r"><div><div id="slot"></div><div id="paper" aria-live="polite"></div></div></div></section>
+<style>
+#cmp{padding:56px 0}#bars{margin:26px 0 8px;display:grid;gap:16px}.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 110px;gap:14px;align-items:center;font-weight:600}
+.bar i{display:flex;height:40px}.bar i s{background:var(--ink)}.bar i s+s{background:var(--red)}.bar>:last-child{font-weight:800;font-size:20px;text-align:right;font-variant-numeric:tabular-nums}
+.key{font-weight:600}.key s{display:inline-block;width:14px;height:14px;background:var(--ink);margin:0 6px -1px 0}.key s+span+s{background:var(--red);margin-left:18px}
+.go{display:inline-block;background:var(--btn);color:var(--btnt);text-decoration:none;padding:13px 22px;border-radius:8px;margin-top:12px}
+@media(max-width:560px){.bar{grid-template-columns:72px minmax(0,1fr) 78px;gap:10px;font-size:15px}.bar>:last-child{font-size:16px}}
+</style>
+<section id="cmp"><div class="w"><h2 id="win"></h2><div id="bars"></div><p class="key"><s></s><span>Plan</span><s></s><span>Payment fees</span></p>
+<p><a class="go" id="go" rel="noopener">See current prices on Shopify</a></p><p id="disc"></p></div></section>
+<style>
+#up{background:var(--band);padding:56px 0}.pts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px;margin-top:26px}.pts b{display:block;font-size:clamp(34px,6vw,60px);font-weight:800;letter-spacing:-.04em;line-height:1}.pts p{margin:10px 0 0}
+#n{padding:56px 0 64px}#n .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 48px;margin-top:14px}
+@media(max-width:640px){.pts,#n .g{grid-template-columns:minmax(0,1fr);gap:26px}#n .g{gap:0}}
+</style>
+<section id="up"><div class="w"><h2>When a bigger plan pays for itself</h2><div class="pts"><div><b>$25,000 a month</b><p>Basic to Grow. Grow costs $50 more a month on yearly billing and takes 0.2 points off online card fees.</p></div><div><b>$110,000 a month</b><p>Grow to Advanced. It costs $220 more a month and takes off another 0.2 points.</p></div></div><p>That is with Shopify Payments. With another provider, the extra fee falls from 2% to 1% on Grow, so Grow pays for itself from $5,000 a month.</p></div></section>
+<section id="n"><div class="w"><h2>How this is worked out</h2><div class="g"><p>US prices from Shopify's pricing page, read in December 2026: Basic $39, Grow $105, Advanced $399 a month, or $29, $79 and $299 a month paid yearly.</p><p>Online card rates are 2.9%, 2.7% and 2.5%, each plus 30¢. Monthly billing includes the offer of $1 a month for the first three months. Shopify says it covers most plans, and offers change.</p><p>With another provider, Shopify adds 2%, 1% or 0.6%. Your provider's own rate is assumed to be 2.9% plus 30¢.</p><p>Not included: domain, apps, themes, ads, tax, premium or foreign cards, refunds and chargebacks. Store Math is independent and is not run by Shopify.</p></div></div></section></main>
+<script>{
+// Paste the approved affiliate link between the quotes. The disclosure then shows by itself.
+const AFF='';
+const $=i=>document.getElementById(i),P=[['Basic',39,29,.029,.02],['Grow',105,79,.027,.01],['Advanced',399,299,.025,.006]],m=n=>'$'+Math.round(n).toLocaleString('en-US');
+$('go').href=AFF||'https://www.shopify.com/pricing';if(AFF){$('go').rel='sponsored noopener';$('disc').textContent='This is an affiliate link. If you start a paid plan through it, Store Math may earn a commission. Your price stays the same.'}
+const num=(i,max)=>Math.min(max,Math.max(0,parseFloat($(i).value)||0));
+const calc=()=>{const o=num('ord',1e5)*12,a=num('aov',1e4),y=$('by').checked,x=$('po').checked,sales=o*a;
+const T=P.map(([n,mo,yr,r,e])=>{const plan=y?yr*12:3+mo*9,rate=x?.029:r,card=sales*rate+o*.3,ext=x?sales*e:0;return{n,mo,yr,plan,rate,e,card,ext,sum:plan+card+ext}}),b=T.reduce((p,c)=>c.sum<p.sum?c:p),row=(l,v,c='')=>`<div class="${c}"><span>${l}</span><span>${v}</span></div>`;
+$('paper').innerHTML=row('','<b>YOUR STORE, YEAR ONE</b>','c').replace('<span></span>','')+`<div class="c"><span>${o.toLocaleString('en-US')} orders at $${a.toLocaleString('en-US')}</span></div><hr>`+(y?row(`${b.n}, 12 months at $${b.yr}`,m(b.plan)):row(`${b.n}, 3 months at $1`,'$3')+row(`${b.n}, 9 months at $${b.mo}`,m(b.mo*9)))+row('<b>Plan</b>',`<b>${m(b.plan)}</b>`)+'<hr>'+row(`Card fee ${(b.rate*100).toFixed(1)}% + 30¢`,'')+row('<b>Card fees</b>',`<b>${m(b.card)}</b>`)+(x?row(`Other provider, ${+(b.e*100).toFixed(1)}%`,'+'+m(b.ext),'red'):'')+'<hr>'+row('TOTAL',m(b.sum),'t')+(sales?row(`of ${m(sales)} in sales`,(b.sum/sales*100).toFixed(1)+'%'):'');
+$('win').textContent=`${b.n} is cheapest for you, at ${m(b.sum)} in year one`;const mx=Math.max(...T.map(t=>t.sum));
+$('bars').innerHTML=T.map(t=>`<div class="bar"><span>${t.n}</span><i><s style="width:${t.plan/mx*100}%"></s><s style="width:${(t.card+t.ext)/mx*100}%"></s></i><span>${m(t.sum)}</span></div>`).join('')};
+$('f').addEventListener('input',calc);$('f').addEventListener('submit',e=>e.preventDefault());calc()}</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body></html>
