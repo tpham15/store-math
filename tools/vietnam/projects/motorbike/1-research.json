@@ -1,0 +1,297 @@
+{
+ "question": "Can a foreign tourist legally ride a motorbike in Vietnam?",
+ "short_answer": "Yes, if you hold an international permit from a 1968 Vienna Convention country that covers motorcycles and carry your home licence with it. Permits from Australia and New Zealand are the 1949 type and are not recognised, and the US State Department says no US licence or permit works. Without a valid permit, only a true moped (max 50 cm3 or 4 kW, and 50 km/h) needs no licence, from age 16.",
+ "why_people_ask": "Rental shops hand over bikes without explaining the licence rule, and online guides contradict each other on which permits count and on the 50cc rule.",
+ "checked": "2026-12-29",
+ "facts": [
+  {
+   "id": "F1",
+   "claim": "A foreign permit counts in Vietnam if it was issued by a 1968 Vienna Convention country and covers the class of vehicle, or if a treaty or agreement with Vietnam recognises it.",
+   "value": "1968 Convention country, right vehicle class, or a treaty",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH (as amended by Law 118/2025/QH15), Art. 57(6)",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "",
+   "confidence": "high",
+   "note": "Read through a tool that paraphrased Art. 57, so no Vietnamese quote is given. The amendment footnote seen on Art. 57 is on clause 9, not clause 6."
+  },
+  {
+   "id": "F2",
+   "claim": "The holder of a 1968 international permit must carry it together with the valid national licence for that vehicle class.",
+   "value": "Permit plus home licence, both on you",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH (as amended by Law 118/2025/QH15), Art. 57(8)(b)",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "",
+   "confidence": "high",
+   "note": "Paraphrased by the reading tool; Decree 168 Art. 18(5)(b) and 18(7)(c) independently fine a rider who has the permit without the national licence."
+  },
+  {
+   "id": "F3",
+   "claim": "UK visitors need the 1968 version of the international permit plus the UK licence to ride or drive.",
+   "value": "1968 IDP + UK licence",
+   "source_title": "GOV.UK travel advice: Vietnam, safety and security",
+   "url": "https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security",
+   "source_date": "updated 2026-12-11",
+   "quote_vi_max_12_words": "",
+   "confidence": "high"
+  },
+  {
+   "id": "F4",
+   "claim": "The US State Department says neither a US licence nor an international permit works in Vietnam, and that renting a moped or motorbike without a Vietnamese licence is illegal.",
+   "value": "US licence: no. IDP: no.",
+   "source_title": "US State Department, Vietnam country page",
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Vietnam.html",
+   "source_date": "page shows 2026-07-02 and 2026-09-15",
+   "quote_vi_max_12_words": "",
+   "confidence": "high",
+   "note": "Advice for US citizens. It gives no convention as the reason."
+  },
+  {
+   "id": "F5",
+   "claim": "New Zealand's AA issues permits under the 1949 Convention and lists Vietnam as a place that does not recognise them.",
+   "value": "NZ permit = 1949, not recognised",
+   "source_title": "AA New Zealand (the issuing body), International Driving Permit",
+   "url": "https://www.aa.co.nz/drivers/driver-licences/international-driving-permit/",
+   "source_date": "undated; refers to changes from 2026-05-01",
+   "quote_vi_max_12_words": "",
+   "confidence": "high"
+  },
+  {
+   "id": "F6",
+   "claim": "Australian permits are issued under the 1949 Convention. The issuer's agent says Australia is not a 1968 member and Vietnam does not recognise the Australian permit.",
+   "value": "Australian permit = 1949, not recognised",
+   "source_title": "AANT, authorised agent of the Australian Automobile Association",
+   "url": "https://aant.com.au/node/283",
+   "source_date": "undated; footer 2026",
+   "quote_vi_max_12_words": "",
+   "confidence": "high"
+  },
+  {
+   "id": "F7",
+   "claim": "A moped (xe gan may) is capped at 50 cm3, or 4 kW if electric, AND a design speed of no more than 50 km/h. Above any of these it is a motorcycle.",
+   "value": "max 50 cm3 / 4 kW / 50 km/h",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH (as amended by Law 118/2025/QH15), Art. 34(1)(g)",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "có vận tốc thiết kế không lớn hơn 50 km/h",
+   "confidence": "high"
+  },
+  {
+   "id": "F8",
+   "claim": "A moped rider needs no driving licence but must be 16 or older, in adequate health, know the traffic rules and be able to ride.",
+   "value": "Age 16+, no licence for a true moped",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH (as amended by Law 118/2025/QH15), Art. 56(4) and 59(1)(a)",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "",
+   "confidence": "high",
+   "note": "Paraphrased by the reading tool. Registration, compulsory insurance, helmet and zero alcohol still apply."
+  },
+  {
+   "id": "F9",
+   "claim": "Class A1 (up to 125 cm3 or 11 kW) and class A (above that) both require age 18.",
+   "value": "18+",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH (as amended by Law 118/2025/QH15), Art. 57(1), 59(1)(b)",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "",
+   "confidence": "high"
+  },
+  {
+   "id": "F10",
+   "claim": "Fine for riding a two-wheeler up to 125 cm3 or 11 kW with no valid licence, or with a 1968 permit but without the home licence.",
+   "value": "VND 2,000,000-4,000,000",
+   "source_title": "Decree 168/2024/ND-CP, government policy portal full text, Art. 18(5)",
+   "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "Không có giấy phép lái xe",
+   "confidence": "high"
+  },
+  {
+   "id": "F11",
+   "claim": "Same offence on a two-wheeler above 125 cm3 or 11 kW, or a three-wheeler; also having a licence of the wrong class.",
+   "value": "VND 6,000,000-8,000,000",
+   "source_title": "Decree 168/2024/ND-CP, government policy portal full text, Art. 18(7)",
+   "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "không phù hợp với loại xe đang điều khiển",
+   "confidence": "high"
+  },
+  {
+   "id": "F12",
+   "claim": "Police may temporarily hold the bike for the licence offences in Art. 18(5) and 18(7), and for alcohol offences.",
+   "value": "Bike can be held",
+   "source_title": "Decree 168/2024/ND-CP, Art. 48(1), English text on Thu Vien Phap Luat",
+   "url": "https://thuvienphapluat.vn/van-ban/Vi-pham-hanh-chinh/Decree-168-2024-ND-CP-penalties-of-administrative-violations-against-regulations-on-road-traffic-safety-643863.aspx?tab=1",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "Khoản 1; điểm a khoản 4; khoản 5; khoản 6; khoản 7",
+   "confidence": "high",
+   "note": "No number of days was found. Do not give one."
+  },
+  {
+   "id": "F13",
+   "claim": "An individual owner who hands a motorbike to someone who does not meet the rider conditions is fined more than an unlicensed rider on a small bike. An organisation pays double.",
+   "value": "Individual VND 8,000,000-10,000,000; organisation VND 16,000,000-20,000,000",
+   "source_title": "Decree 168/2024/ND-CP, government policy portal full text, Art. 32(10)",
+   "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "giao xe hoặc để cho người không đủ điều kiện",
+   "confidence": "high"
+  },
+  {
+   "id": "F14",
+   "claim": "Any alcohol in blood or breath while riding is prohibited.",
+   "value": "Limit is zero",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH (as amended by Law 118/2025/QH15), Art. 9(2)",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "trong máu hoặc hơi thở có nồng độ cồn",
+   "confidence": "high"
+  },
+  {
+   "id": "F15",
+   "claim": "Motorbike alcohol fine, lowest band: up to 50 mg/100 ml blood or 0.25 mg/l breath.",
+   "value": "VND 2,000,000-3,000,000",
+   "source_title": "Decree 168/2024/ND-CP, government policy portal full text, Art. 7(6)(a)",
+   "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "",
+   "confidence": "high"
+  },
+  {
+   "id": "F16",
+   "claim": "Middle band: above 50 to 80 mg/100 ml, or above 0.25 to 0.4 mg/l breath.",
+   "value": "VND 6,000,000-8,000,000",
+   "source_title": "Decree 168/2024/ND-CP, government policy portal full text, Art. 7(8)(b)",
+   "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "",
+   "confidence": "high"
+  },
+  {
+   "id": "F17",
+   "claim": "Top band: above 80 mg/100 ml, or above 0.4 mg/l breath. Also a 22 to 24 month licence suspension.",
+   "value": "VND 8,000,000-10,000,000",
+   "source_title": "Decree 168/2024/ND-CP, government policy portal full text, Art. 7(9)(d) and 7(12)(c)",
+   "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "",
+   "confidence": "high",
+   "note": "How a suspension is applied to a foreign permit was not checked."
+  },
+  {
+   "id": "F18",
+   "claim": "Rider and passenger must both wear a fastened helmet. The law lists no exception to this duty.",
+   "value": "VND 400,000-600,000",
+   "source_title": "Decree 168/2024/ND-CP, government policy portal full text, Art. 7(2)(h) and (i); duty in Law Art. 33(2)",
+   "url": "https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm",
+   "source_date": "In force 2025-01-01; amended by Decree 238/2026/ND-CP from 2026-08-15",
+   "quote_vi_max_12_words": "đội mũ bảo hiểm theo đúng quy chuẩn kỹ thuật quốc gia",
+   "confidence": "high",
+   "note": "Corrected after QC re-read on 2026-12-29. The under-6 exception in Decree 168 Art. 7(2)(i) only spares the rider that fine; it does not remove the duty in Law Art. 33(2). The passenger's own fine, Art. 12(5)(b), has no exception. Never say children are exempt."
+  },
+  {
+   "id": "F19",
+   "claim": "Travel insurance may refuse medical bills after a crash if the rider had no licence.",
+   "value": "May not pay",
+   "source_title": "US State Department, Vietnam country page",
+   "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Vietnam.html",
+   "source_date": "page shows 2026-07-02 and 2026-09-15",
+   "quote_vi_max_12_words": "",
+   "confidence": "high",
+   "note": "No insurer's policy wording was read. Say 'may', never 'will'."
+  },
+  {
+   "id": "F20",
+   "claim": "Decree 238/2026 amended Decree 168 from 15 August 2026. In Art. 18 it rewrites only point 4(a) (riders aged 16 to under 18); it leaves Art. 7 alone and makes wording changes in Art. 47 and 48.",
+   "value": "Adult rider fines unchanged",
+   "source_title": "Decree 238/2026/ND-CP on Thu Vien Phap Luat",
+   "url": "https://thuvienphapluat.vn/van-ban/EN/Vi-pham-hanh-chinh/Decree-238-2026-ND-CP-amendments-to-Decree-168-2024-ND-CP/726899/tieng-anh.aspx",
+   "source_date": "issued 2026-06-26, in force 2026-08-15",
+   "quote_vi_max_12_words": "",
+   "confidence": "medium",
+   "note": "Read on a private law database, not a government site. English side is partly behind a paywall. QC could not confirm that Decree 238/2026 leaves Article 7 alone."
+  },
+  {
+   "id": "F21",
+   "claim": "Vietnamese law lets a valid foreign licence be exchanged for a Vietnamese one.",
+   "value": "Exchange exists; who qualifies was not confirmed",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH (as amended by Law 118/2025/QH15), Art. 62(2)(dd)",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "",
+   "confidence": "medium",
+   "note": "Conditions sit in a Ministry of Public Security circular; Circular 108/2026/TT-BCA is cited for exchanges from 2026-07-01 but was not read."
+  },
+  {
+   "id": "F22",
+   "claim": "Riding as a passenger needs no licence; GOV.UK names Grab and XanhSM as apps for licensed cabs.",
+   "value": "Passenger option",
+   "source_title": "GOV.UK travel advice: Vietnam, safety and security",
+   "url": "https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security",
+   "source_date": "updated 2026-12-11",
+   "quote_vi_max_12_words": "",
+   "confidence": "medium",
+   "note": "GOV.UK speaks of cabs, not motorbike taxis. That passengers need no licence is inferred: the licence rules read cover the driver."
+  },
+  {
+   "id": "F23",
+   "claim": "A rider must also carry the vehicle registration and the compulsory liability insurance certificate. Riding without valid insurance is fined, and GOV.UK says driving without third-party insurance is illegal.",
+   "value": "Registration + compulsory insurance, both on you",
+   "source_title": "Law 36/2024/QH15, consolidated text 55/VBHN-VPQH, Art. 56(1); Decree 168/2024/ND-CP, Art. 18(2); GOV.UK travel advice: Vietnam, safety and security",
+   "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/3/55-vbhn-vpqh.pdf",
+   "source_date": "Law in force 2025-01-01; amendments in force 2026-07-01",
+   "quote_vi_max_12_words": "",
+   "confidence": "high",
+   "note": "Source: QC re-read on 2026-12-29 (6-qc-report.md, item 2), through a tool that gives summaries, so do not quote it word for word. The fine amount was not recorded; do not give one. Other pages: https://xaydungchinhsach.chinhphu.vn/toan-van-nghi-dinh-168-2024-nd-cp-quy-dinh-xu-phat-vi-pham-hanh-chinh-ve-trat-tu-atgt-duong-bo-119241231164556785.htm and https://www.gov.uk/foreign-travel-advice/vietnam/safety-and-security"
+  }
+ ],
+ "common_wrong_answers": [
+  {
+   "claim": "Australia and New Zealand are 1968 Convention countries, so their permits should be accepted.",
+   "where_seen": "https://www.vietnamtourism.com/en/driving-in-vietnam-international-permits-rules-and-renting-a-motorbike-legally (updated 2026-12-23; looks like a private commercial site)",
+   "why_wrong": "The bodies that issue those permits say they are 1949 permits and that Vietnam does not recognise them (F5, F6)."
+  },
+  {
+   "claim": "A 50cc scooter also needs an international permit; there is no cc threshold.",
+   "where_seen": "https://www.vietnamtourism.com/en/international-driving-permit-for-motorbikes-in-vietnam-what-your-license-really-covers (FAQ; another section of the same page implies the opposite)",
+   "why_wrong": "The law exempts a true moped from the licence, from age 16 (F7, F8)."
+  },
+  {
+   "claim": "The fine for riding without a licence runs from 400,000 or 2,000,000 up to 6,000,000 dong.",
+   "where_seen": "https://www.vietnamtourism.com/en/driving-in-vietnam-international-permits-rules-and-renting-a-motorbike-legally",
+   "why_wrong": "For adults it is 2-4 million up to 125 cm3 and 6-8 million above (F10, F11)."
+  }
+ ],
+ "surprise": "The owner who hands over the bike faces a bigger fine (8-10 million dong) than the unlicensed tourist riding it on a bike up to 125 cm3 (2-4 million dong).",
+ "what_to_do": [
+  "Look at the permit itself: it must say it is issued under the 1968 convention and must cover motorcycles.",
+  "Carry the permit and the home licence together, plus the bike's registration and compulsory insurance papers.",
+  "If your permit is the 1949 type, do not ride a motorcycle on it. Ride as a passenger, or ask the provincial Traffic Police about a Vietnamese licence.",
+  "For a licence-free moped, check the papers for engine size or power AND design speed.",
+  "Ask your insurer in writing whether you are covered on a motorbike in Vietnam with your exact licence.",
+  "Do not ride after any alcohol, and wear a fastened helmet."
+ ],
+ "open_questions": [
+  "UN treaty list NOT read: treaties.un.org is blocked by this session's network settings and a retry through the fetch tool was denied. Vietnam's formal status under the 1949 Convention is therefore unconfirmed, and its 1968 membership is supported only indirectly by the law, the decree and the motoring clubs. A person should open the UN list before publishing.",
+  "Canada and other countries were not checked. Do not name them.",
+  "Why US permits fail: that they are the 1949 type was seen only on a private site. Use the State Department's statement without the reason.",
+  "Whether a national licence from a 1968 country is enough without the permit: the reading of Art. 57(6) was ambiguous. Tell viewers to carry both.",
+  "Who may exchange a foreign licence (visa type, length of stay): read Circular 108/2026/TT-BCA.",
+  "How long police may hold a bike: not found.",
+  "Licence points for the lowest alcohol band: two readings of Decree 168 disagreed, so points are left out.",
+  "Whether anything after Decree 238/2026 changed the fines: none turned up in one search, but no dedicated check was made.",
+  "No insurer's own policy wording was read. The current Smartraveller road-safety text could not be loaded."
+ ],
+ "do_not_say": [
+  "Vietnam is / is not a party to the 1949 Convention",
+  "Any international driving permit works, or no international permit works",
+  "Anything under 50cc is fine, without the 4 kW, 50 km/h and age 16 conditions",
+  "Insurance will never pay, or will always pay",
+  "A number of days the bike is held",
+  "Tourists can convert their licence",
+  "Police do not check, or any way to avoid a check or fine",
+  "That the channel tested, rented or rode anything"
+ ]
+}
