@@ -1,0 +1,11 @@
+node_modules
+models
+build
+public
+src
+f
+sheet.jpg
+*.mp4
+package-lock.json
+package.json
+__pycache__

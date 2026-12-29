@@ -1,0 +1,9 @@
+{"topic":"TikTok Shop fees in the US: what a seller keeps from a $30 sale","checked":"2026-12-29",
+"why":"Search results disagree: several guides say 8% since August 2026, TikTok's own table says 6%.",
+"facts":{
+"referral_pct":{"v":0.06,"src":"https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682&lang=en","note":"Category table updated 12/01/2026, 6% in most categories; base includes customer shipping fee, minus seller discount"},
+"ship_1":{"v":4.70,"src":"https://seller-us.tiktok.com/university/essay?knowledge_id=3507056320268087&lang=en","note":"Fulfilled by TikTok, 8+ to 12 oz, 1 unit, card effective Nov 1 2026"},
+"ship_2":{"v":3.05,"src":"https://seller-us.tiktok.com/university/essay?knowledge_id=3507056320268087&lang=en","note":"same tier, 2 units in one order, per unit"},
+"refund_admin_pct":{"v":0.20,"src":"https://seller-us.tiktok.com/university/essay?knowledge_id=5982454398175018&lang=en","note":"20% of the referral fee, cap $5 per SKU"},
+"etsy":{"v":3.30,"src":"https://www.etsy.com/legal/fees/","note":"$0.20 + 6.5% + 3% + $0.25 on $30"}},
+"assumptions":{"price":30,"product_cost":8,"commission_pct":0.15,"weight_oz":10,"buyer_shipping":0}}
